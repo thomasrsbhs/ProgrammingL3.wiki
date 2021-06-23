@@ -8,6 +8,7 @@ var pXspeed
 var pYspeed
 
 constants:
+
 const UP_KEY = 87;
 const DOWN_KEY = 83;
 const LEFT_KEY = 65;
