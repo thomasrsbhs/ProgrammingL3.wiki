@@ -6,6 +6,7 @@ How to play:
 
 jump onto the platforms which spawn above you. Player will have to jump and use the arrows to land safely. Use the keys to avoid enemies  
 
+
 How to win:
 
 
