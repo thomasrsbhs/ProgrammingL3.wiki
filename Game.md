@@ -21,5 +21,10 @@ miss a platform and fall to your death. Or hit an enemy.
 Controls:
 
 Spacebar - move up 
+
+
 Left key - move left
+
+
 Right key - move right
+
