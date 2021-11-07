@@ -18,7 +18,7 @@ Last as long as possible, accumulate score over time
 How to lose: 
 
 
-miss a platform and fall to your death. Or land on a killer platform or get hit by a projectile. 
+miss a platform and fall to your death. Or land on a false platform. 
 
 Controls:
 
