@@ -39,6 +39,9 @@ var platform = new Platform(pXpos, pYpos, pSize, pSize, 'purple', pXspeed, pYspe
 var platforms = [];
 
 
+
+var gameRun = true; //for running game and game over
+
 functions: //funcs will need:
 
 func mainloop() //runs all functions through an infinite loop,
@@ -51,7 +54,7 @@ setUp = false;
 
 //will need  platforms.forEach if statement 
 
-func createPlatforms() //makes blocks for the player to jump on, use math.floor/math.random to make spawn pos and speed random
+func makePlatform() //makes blocks for the player to jump on, use math.floor/math.random to make spawn pos and speed random
 
 
 func keyPressed() //for reading a key pressed
