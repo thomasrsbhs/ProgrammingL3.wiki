@@ -8,6 +8,8 @@ jump onto the platforms which spawn above you. Player will jump as they touch a 
 
 Gravity will act on the player as they are in the air, so you have to be quick to each platform.  Player can use the gravity to get to platforms faster and to judge what platforms they can make it to.  
 
+* Auto-Jump and New Jump branches are versions of the game with changes which make the gameplay unique but the overall experience is still the same
+
 
 How to win:
 
