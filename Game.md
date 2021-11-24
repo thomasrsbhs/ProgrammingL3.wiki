@@ -4,9 +4,9 @@ Doodle Jump/platform jumper
 How to play:
 
 
-jump onto the platforms which spawn above you. Player will jump as they touch a platform & must use the arrows to land safely. Use the keys to avoid enemies or dangerous platforms. 
+jump onto the platforms which spawn above you. Player will jump as they touch a platform & must use the movement keys to land safely. Use the keys to avoid enemies or dangerous platforms. //originally players were able to control their jump but this was changed to make player movement more simplistic and more classic, based on teacher and classmate feedback during testing. 
 
-Gravity will act on the player as they are in the air, so you have to be quick to each platform.   
+Gravity will act on the player as they are in the air, so you have to be quick to each platform.  Player can use the gravity to get to platforms faster and to judge what platforms they can make it to.  
 
 
 How to win:
